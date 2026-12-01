@@ -1,0 +1,82 @@
+/* headings */
+main h1,
+main h2 {
+    font-size: 50px;
+    font-family: "Sedgwick Ave Display", serif;
+    text-align: center;
+    text-transform: none;
+    text-decoration: none;
+    color: #fefefe;
+    -webkit-text-stroke: 1px black;
+    text-shadow: 2px 2px 5px #f14603;
+}
+
+/* About page layout */
+main {
+    width: 100%;
+    max-width: fit-content;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;   /* stacked on phones */
+    gap: 1.5rem;
+}
+
+/* shared style for all four containers */
+main > div {
+    padding: 8px;
+    background: #dfc5a6;
+    color: #312417;
+    border: 3px solid #955922;
+    outline: 5px solid #dfc5a6;
+    outline-offset: 0;
+    border-radius: 8px;
+    font-size: 22px;
+}
+
+/* intro */
+#container1 {
+    text-align: center;
+}
+
+/* Jeff and Bella cards */
+#container2,
+#container3 {
+    display: flex;
+    flex-direction: column;
+}
+
+#container2 img,
+#container3 img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 auto 1rem;
+    display: block;
+}
+
+#container2 ul,
+#container3 ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* last section */
+#container4 {
+    line-height: 1.7;
+}
+
+/* wider screens: intro on top, Jeff and Bella side by side, story on the bottom */
+@media (min-width: 800px) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #container1,
+    #container4 {
+        grid-column: 1 / -1;
+    }
+}

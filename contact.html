@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mad Dachshunds is a website dedicated to the love and appreciation of dachshunds. Explore our collection of adorable dachshund photos, learn about their unique characteristics, and connect with fellow dachshund enthusiasts.">
+    <title>Mad Dachshunds | Contact Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <header>
+        <h1>Mad Dachshunds!</h1>
+        <input id="hamburger_checkbox" type="checkbox">
+        <label for="hamburger_checkbox" class="hamburger_icon">
+            <img src="images/hamburger_icon.jpg" alt="Menu" width="30" height="30"> 
+            <span class="sr-only">Toggle navigation</span>
+        </label>
+        
+        <nav>
+            <a href="index.html">Home</a>       
+            <a href="photos.html">Photos</a>
+            <a href="about.html">About</a>
+            <a class="active_nav" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+<main>  
+    <form>
+       <h2>Contact Us</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter Your Name" autocomplete="name" required><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter Your Email" autocomplete="email" required><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter Your Phone Number" autocomplete="tel" required><br>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Enter Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</main>  
+
+    <footer>
+        <p>&copy; 2026 Mad Dachshunds. All rights reserved.</p>
+    </footer>
+</body>      
+</html>

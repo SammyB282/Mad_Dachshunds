@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- this fits the page to the screen -->
+    <meta name="description" content="Mad Dachshunds is a website dedicated to the love and appreciation of dachshunds. Explore our collection of adorable dachshund photos, learn about their unique characteristics, and connect with fellow dachshund enthusiasts.">
+    <title>Mad Dachshunds | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <header>
+        <h1>Mad Dachshunds!</h1>
+        <input id="hamburger_checkbox" type="checkbox">
+        <label for="hamburger_checkbox" class="hamburger_icon">
+            <img src="images/hamburger_icon.jpg" alt="Menu" width="30" height="30"> 
+            <span class="sr-only">Toggle navigation</span> <!-- this is for screen readers only -->
+        </label>
+
+        <nav>
+            <a class="active_nav" href="index.html">Home</a>       
+            <a href="photos.html">Photos</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- sidebar with external links -->
+        <aside>
+            <a href="https://www.greencrossvets.com.au/pet-library/dogs/breed-guides/dachshund-owners-guide/" target="_blank">Dachshund Owners Guide</a>
+            <a href="https://youdidwhatwithyourweiner.com/" target="_blank">You Did What With Your Weiner?</a>
+            <a href="https://www.discoveranimals.org/index.php/pets/petanimal/dachshund" target="_blank">Dachshund Information</a>
+            <a href="https://www.mydachshundonline.com.au/" target="_blank">My Dachshund Online</a>
+        </aside>
+    
+        <section class="hero">
+            <picture>
+                <source media="(min-width: 1200px)" srcset="images/hero_1920.jpg">
+                <source media="(min-width: 600px)" srcset="images/hero_960.jpg">
+                <img src="images/hero_480.jpg" alt="Silhouette of sausage dogs">
+            </picture>
+            <img class="hero-overlay" src="images/hero_overlay_1920.png" alt="Bella and Jeff the Dachshunds" width="1920" height="960">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mad Dachshunds. All rights reserved.</p>
+    </footer>
+</body>      
+</html> 
+           

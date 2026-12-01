@@ -1,0 +1,56 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 5px;
+}
+
+/* phones: 1 across (1x16) */
+.column {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 6px;
+    margin-top: 30px;
+    text-align: center;
+    color: hsl(0, 6%, 88%);
+}
+
+/* the frame around each photo and its caption */
+.column figure {
+    margin: 20px;
+    padding: 6px;
+    border: 3px solid #d68c31;
+    border-radius: 8px;
+}
+
+.column img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.column figcaption {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* tablets: 2 across (2x8) */
+@media only screen and (min-width: 768px) {
+    .column {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* desktops: 4 across (4x4) */
+@media only screen and (min-width: 1200px) {
+    .column {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}

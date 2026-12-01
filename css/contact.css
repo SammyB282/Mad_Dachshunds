@@ -1,0 +1,95 @@
+/* page content */
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* heading */
+h2 {
+  margin: 24px 0 16px;
+  font-family: "Sedgwick Ave Display", serif;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  text-align: center;
+  text-transform: uppercase;
+  color: #fefefe;
+  -webkit-text-stroke: 0.1px black;
+  text-shadow: 2px 2px 5px #f14603;
+}
+
+/* form card */
+form {
+  max-width: 700px;
+  width: 100%;
+  margin: 16px auto;
+  padding: 20px;
+  background-color: #dfc5a6;
+  border: 3px solid #955922;
+  outline: 5px solid #dfc5a6;
+  outline-offset: 0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+
+/* labels */
+form label {
+  display: block;
+  margin-top: 12px;
+  font-size: 20px;
+  color: #312417;
+}
+
+/* all fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 14px;
+  background-color: #fdf6ec;
+  color: #312417;
+  border: 3px solid #955922;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 20px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* active field */
+form input:focus,
+form textarea:focus {
+  border-color: #f1581c;
+  outline: none;
+  box-shadow: 0 0 5px rgba(241, 70, 3, 0.4);
+}
+
+/* submit button */
+form button[type="submit"] {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px 20px;
+  background-color: #955922;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button[type="submit"]:hover,
+form button[type="submit"]:focus {
+  background-color: #312417;
+  color: #ebe0d5;
+}

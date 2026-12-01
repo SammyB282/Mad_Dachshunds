@@ -1,0 +1,191 @@
+/* shared page, header, footer, and nav styles */
+
+/* reset default spacing for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* stack page sections and keep the footer at the bottom of the page */
+body {
+    font-family: "Nunito", sans-serif;
+    line-height: 1.5;
+    color: #ebe0d5;
+    background-color: #312417;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* site header with title and menu */
+header {
+    background-color: #d68c31;
+    color: white;
+    padding: 8px 16px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Footer */
+footer {
+    background-color: #d68c31;
+    color: #312417;
+    padding: 16px 32px;
+    text-align: center;
+    font-size: 25px;
+    position: relative;
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Site title */
+h1 {
+    font-family: "Sedgwick Ave Display", serif;
+    font-size: clamp(2rem, 9vw, 7.5rem);
+    padding-left: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: normal;
+    flex: 1; 
+    text-decoration: underline;
+    -webkit-text-stroke: 2px black;
+    text-shadow: 2px 2px 5px #f14603;
+}
+
+/* Hidden checkbox toggles the mobile menu */
+#hamburger_checkbox {
+    display: none;
+}
+
+/* Mobile menu button. */
+.hamburger_icon {
+    display: none;
+    cursor: pointer;
+    z-index: 1001;
+    margin-left: 10px;
+}
+
+/* Menu icon. */
+.hamburger_icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Hide text visually but keep it available to screen readers */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Navigation links */
+nav {
+    display: flex;
+    gap: 16px;
+    background-color: #59635d;
+    justify-content: flex-end;
+    flex: none;
+    margin-left: auto;
+}
+
+/* Menu link styles */
+nav a {
+    font-family: "Sedgwick Ave Display", serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    -webkit-text-stroke: 0.1px black;
+    text-shadow: 2px 2px 5px #f14603;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Menu link hover style. */
+nav a:hover {
+    background: #59635d;
+    color: #ebe0d5;
+    border-radius: 8px;
+    transform: none;
+}
+
+/* Highlight the current page link. */
+nav a.active_nav {
+    background: #955922;
+    border-radius: 8px;
+    color: white;
+}
+
+/* Mobile styles: screens up to 768px. */
+@media only screen and (max-width: 768px){ 
+
+/* Show menu button. */
+.hamburger_icon {
+        display: block;
+    }
+
+    /* Hide the dropdown until the checkbox is ticked. */
+    nav {
+        display: none;
+        flex-direction: column;
+        gap: 16px;
+        background-color: #59635d;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 200px; /*200px; Adjust based on your design */
+        z-index: 999;
+        border-radius: 0 0 8px 8px;
+    }
+
+    /* Show the following nav when the checkbox is ticked. */
+    #hamburger_checkbox:checked ~ nav {
+        display: flex;
+    }
+
+    nav a {
+        padding: 16px;
+        border-radius: 0;
+        font-size: 18px;
+        text-align: center;
+    }
+}
+
+@media only screen and (min-width:769px) {
+   
+    nav {
+        display: flex;
+        flex-direction: row;
+        gap: 32px;
+        position: static;
+        background: none;
+    }
+
+    nav a {
+        color: #ffffff;
+        padding: 16px;
+        border-radius: 0;
+        font-size: 25px;
+        text-align: center;
+    }
+}
